@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-software
-commander-software by Asif
+# commander-software
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-software/
